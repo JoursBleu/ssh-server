@@ -124,6 +124,8 @@ fun SettingsScreen() {
                         }
                     }
                 }
+
+                ShellStartupSettings()
             }
         }
 
